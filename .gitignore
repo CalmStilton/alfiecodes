@@ -3,3 +3,6 @@ config/
 projects/
 .venv/
 __pycache__/
+
+# Claude Code project notes: local only, never pushed
+CLAUDE.md
