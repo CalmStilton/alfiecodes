@@ -17,7 +17,7 @@ import pgzlite  # noqa: E402
 pgzlite.FPS = 0  # no frame limiter in tests
 
 # Real games are not stored in this public repo. Point ALFIE_GAMES elsewhere to test them.
-GAMES = pathlib.Path(os.environ.get("ALFIE_GAMES", "/project/src/Thinky-Stack/alfies-arcade"))
+GAMES = pathlib.Path(os.environ.get("ALFIE_GAMES", "/project/Other/alfies-arcade"))
 needs_games = pytest.mark.skipif(not (GAMES / "PacMan.py").exists(), reason="game files not present")
 
 
